@@ -1,0 +1,5 @@
+AddTask: #1 created
+AddTask: title is required
+AddTask: #2 created
+CompleteTask: #1 done
+Open: #2 Run every snippet

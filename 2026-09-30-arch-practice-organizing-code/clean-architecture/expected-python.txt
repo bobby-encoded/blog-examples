@@ -1,0 +1,4 @@
+INV-1: paid 100, 20 left
+INV-1: rejected, overpayment: 20 outstanding
+INV-1: paid 20, 0 left
+receipts sent: ['INV-1']

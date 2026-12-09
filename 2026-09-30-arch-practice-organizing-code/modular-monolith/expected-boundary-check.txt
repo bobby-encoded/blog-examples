@@ -1,0 +1,1 @@
+BOUNDARY VIOLATION: shop/orders/report.py: imports shop.inventory._internal

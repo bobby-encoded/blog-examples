@@ -1,0 +1,6 @@
+  [log] AddTask -> '#1 created'
+  [log] AddTask -> 'title is required'
+  [log] AddTask -> '#2 created'
+  [log] CompleteTask -> '#1 done'
+  [log] CompleteTask -> '#7 not found'
+  [log] ListOpenTasks -> ['#2 Run every snippet']

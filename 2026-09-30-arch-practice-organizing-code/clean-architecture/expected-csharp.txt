@@ -1,0 +1,5 @@
+INV-1: paid 100, 20 left
+INV-1: rejected, overpayment: 20 outstanding
+  [receipt] INV-1 settled
+INV-1: paid 20, 0 left
+INV-9: not found

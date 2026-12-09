@@ -1,0 +1,3 @@
+order 1 placed: 2 x SKU-1
+rejected: SKU-2 out of stock
+SKU-1 left: 3
