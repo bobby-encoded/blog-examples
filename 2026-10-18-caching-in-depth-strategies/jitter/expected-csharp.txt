@@ -1,0 +1,9 @@
+no jitter:     worst second has 1000 keys expiring
++/-10% jitter: worst second has 30 keys expiring
+xfetch trial 1: the read at t=51.5s refreshes early
+xfetch trial 2: the read at t=55.3s refreshes early
+xfetch trial 3: the read at t=51.6s refreshes early
+xfetch trial 4: the read at t=54.4s refreshes early
+xfetch trial 5: the read at t=54.0s refreshes early
+no negative cache:   5 lookups for user 999 -> 5 DB calls
+with negative cache: 5 lookups for user 999 -> 1 DB call

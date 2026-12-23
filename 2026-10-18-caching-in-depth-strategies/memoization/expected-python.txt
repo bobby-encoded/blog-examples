@@ -1,0 +1,3 @@
+plain fib(25)    = 75025  calls=242785
+memoized fib(25) = 75025  calls=26  CacheInfo(hits=23, misses=26, maxsize=None, currsize=26)
+price after update: 10  (stale forever, until cache_clear())

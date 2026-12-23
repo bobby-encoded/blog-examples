@@ -1,0 +1,13 @@
+-- write-through: cache and DB updated together --
+write p1=v2   caller waited 21 ms  db writes=1
+read  p1 -> v2 (cache hit, 1 ms)
+-- write-around: DB only, cache entry dropped --
+write p1=v3   caller waited 21 ms  db writes=2
+read  p1 -> v3 (cache miss, read DB, 21 ms)
+read  p1 -> v3 (cache hit, 1 ms)
+-- write-behind: cache now, DB later --
+write views=1  caller waited 1 ms  db writes=2
+write views=2  caller waited 1 ms  db writes=2
+write views=3  caller waited 1 ms  db writes=2
+flush: 1 DB write(s) for 3 cache writes  db writes=3  db views=3
+wrote views=4, then the cache node crashed before the flush. db views=3

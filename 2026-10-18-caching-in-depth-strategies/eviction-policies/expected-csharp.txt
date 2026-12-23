@@ -1,0 +1,8 @@
+hot A,B then a one-off scan: ABABCDEAB
+  FIFO hits=2
+  LRU  hits=2
+  LFU  hits=4
+old favourites, new hot pair: AAABBBCDCDCD
+  FIFO hits=8
+  LRU  hits=8
+  LFU  hits=4

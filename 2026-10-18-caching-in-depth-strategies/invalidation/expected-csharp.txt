@@ -1,0 +1,6 @@
+ttl only        t=30 p1=$10  (stale)
+ttl only        t=61 p1=$12  (fresh after expiry)
+delete on write p1=$13
+tag bump        p2=$22 p3=$33  db reads=5  keys held=5
+                node B dropped p2
+event-driven    node B p2=$25

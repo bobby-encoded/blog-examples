@@ -1,0 +1,2 @@
+naive:         100 requests -> 100 DB calls
+single-flight: 100 requests -> 1 DB call

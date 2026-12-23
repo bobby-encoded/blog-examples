@@ -1,0 +1,3 @@
+plain fib(25)    = 75025  calls=242785
+memoized fib(25) = 75025  calls=26  entries=26
+price after update: 10  (stale forever, nothing ever removes it)

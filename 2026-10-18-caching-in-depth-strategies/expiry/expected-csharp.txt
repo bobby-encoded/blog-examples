@@ -1,0 +1,3 @@
+absolute 30s                 t=20:hit  t=40:MISS t=60:MISS t=80:MISS
+sliding 30s                  t=20:hit  t=40:hit  t=60:hit  t=80:hit 
+sliding 30s, capped at 60s   t=20:hit  t=40:hit  t=60:MISS t=80:MISS

@@ -1,0 +1,16 @@
+-- cache-aside (ttl 60s) --
+t=  0s  get p1 -> Widget $10  MISS  db reads=1
+t= 10s  get p1 -> Widget $10  hit   db reads=1
+t= 50s  get p1 -> Widget $10  hit   db reads=1
+t= 70s  get p1 -> Widget $10  MISS  db reads=2
+-- read-through (ttl 60s) --
+t=  0s  get p1 -> Widget $10  MISS  db reads=1
+t= 10s  get p1 -> Widget $10  hit   db reads=1
+t= 50s  get p1 -> Widget $10  hit   db reads=1
+t= 70s  get p1 -> Widget $10  MISS  db reads=2
+-- refresh-ahead (ttl 60s) --
+t=  0s  get p1 -> Widget $10  MISS  db reads=1
+t= 10s  get p1 -> Widget $10  hit   db reads=1
+t= 50s  get p1 -> Widget $10  hit   db reads=1
+         background refresh ran (1)  db reads=2
+t= 70s  get p1 -> Widget $10  hit   db reads=2
