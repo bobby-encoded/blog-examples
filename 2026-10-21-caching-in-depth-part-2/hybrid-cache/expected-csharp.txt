@@ -1,0 +1,4 @@
+10 concurrent misses, db calls: 1
+another read, db calls: 1
+product 2, db calls: 2
+after RemoveByTagAsync, db calls: 4

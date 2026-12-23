@@ -1,0 +1,6 @@
+3 components, same time: 39 39 39 server calls: 1
+fresh read: 39 server calls: 1
+stale read (served at once): 39
+next read: 35 server calls: 2
+after mutation + invalidate: 29 server calls: 3
+entries after gcTime with no readers: 0

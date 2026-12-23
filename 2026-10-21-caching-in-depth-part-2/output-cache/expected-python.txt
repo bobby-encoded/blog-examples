@@ -1,0 +1,4 @@
+{"page": 1, "price": 39.0}  handler runs: 1
+{"page": 1, "price": 39.0}  handler runs: 1
+{"page": 2, "price": 39.0}  handler runs: 2
+{"page": 1, "price": 29.0}  handler runs: 3
